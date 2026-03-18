@@ -74,7 +74,7 @@ export default function Todo() {
        return (
         <div className="flex justify-between">
            <Link href={`/todo/${todo.id}`}>
-            <li>{todo.id} - {todo.title} </li>
+             <li>{todo.id} - {todo.title} -{todo.completed}</li>
           </Link>
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
